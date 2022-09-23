@@ -4,6 +4,7 @@ Comienzo del proyecto definitivamente.
 
 Proyecto: Banco
 
+---
 
 (egiam) Hasta el 23/09: Comienzo con falta de organización y como 'Scrum Master' me hago responsable de la misma, planeo mejorarla en los próximos días y analizar la redistribución de tareas para poder lograr el sprint a tiempo.
 
