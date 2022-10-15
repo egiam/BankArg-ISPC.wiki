@@ -11,3 +11,10 @@ Se espera avanzar rápido en este inicio e intentar terminar todo el comienzo de
 No se pudo finalizar todo para el lunes pasado, hubo inconvenientes y falta de tiempo, fue más difícil de lo esperado, pero se está sobrellevando acordemente por ahora.
 
 ---
+
+(egiam) 14/10: Mini Reuniones entre distintos integrantes por algunos fallos y errores en ciertas cosas (Git, HTML, CSS, etc.)
+Se realizó una mini llamada con esa persona para intentar solucionar el problema con éxito y explicarle en el camino. Todos los problemas solucionados con éxito.
+
+Reunion chica al final del día para intentar resolver un problema, y posteriormente se pasó a intentar realizar los diagramas más acordemente.
+
+---
