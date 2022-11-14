@@ -11,6 +11,8 @@ Link al sitio en linea: https://egiam.github.io/DesarrolloWeb-SegundoSemestre/fr
 
 Link al video: https://youtu.be/rN-Nq3JZeyk
 
+Link al sitio de WordPress en linea: http://bankarg.byethost7.com/
+
 ---
 
 Sprint Actual: 2
