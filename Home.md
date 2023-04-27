@@ -1,4 +1,4 @@
-Welcome to the DesarrolloWeb-SegundoSemestre wiki!
+Welcome to the BankArg-ISPC wiki!
 
 Comienzo del proyecto definitivamente.
 
@@ -7,14 +7,14 @@ Nombre: BankArg
 
 ---
 
-Link al sitio en linea: https://egiam.github.io/DesarrolloWeb-SegundoSemestre/front/index.html
+Link al sitio en línea: https://egiam.github.io/BankArg-ISPC/front/index.html
 
 Link al video: https://youtu.be/rN-Nq3JZeyk
 
-Link al sitio de WordPress en linea: http://bankarg.byethost7.com/
+Link al sitio de WordPress en línea: http://bankarg.byethost7.com/
 
 ---
 
 Sprint 2022: 2
 
-Sprint Actual(2023): 0 
+Sprint Actual(2023): 1
