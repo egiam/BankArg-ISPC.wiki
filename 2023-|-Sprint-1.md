@@ -4,6 +4,10 @@
 
 ---
 
-27/04: Se hizo meeting para continuar el proyecto, explique a los compañeros como fui realizando el proyecto de angular asi lo entienden, y revisamos lo por hacer asi creamos una división de tareas.
+27/04: Se hizo meeting para continuar el proyecto, explique a los compañeros como fui realizando el proyecto de Angular, así lo entienden, y revisamos lo por hacer asi creamos una división de tareas.
+
+---
+
+02/05: Meeting con compañeros, realizando el proyecto, repartiendo un poco las tareas, y analizando que nos falta de pasar correctamente con Angular.
 
 ---
